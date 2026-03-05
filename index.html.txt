@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Miguel ❤️</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#ff758c,#ff7eb3);
+text-align:center;
+color:white;
+margin:0;
+}
+
+.container{
+padding:40px;
+}
+
+input{
+padding:10px;
+border:none;
+border-radius:10px;
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:10px;
+background:white;
+color:#ff4d6d;
+font-weight:bold;
+cursor:pointer;
+}
+
+img{
+width:250px;
+border-radius:20px;
+margin:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.section{
+margin-top:40px;
+}
+
+audio{
+margin-top:10px;
+}
+
+.hidden{
+display:none;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+let password = document.getElementById("password").value;
+
+if(password === "teamo"){
+document.getElementById("login").style.display="none";
+document.getElementById("contenido").style.display="block";
+}else{
+alert("Contraseña incorrecta ❤️");
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div id="login" class="container">
+
+<h1>Una sorpresa para Miguel 🎁</h1>
+
+<p>Ingresa la contraseña</p>
+
+<input type="password" id="password">
+
+<br><br>
+
+<button onclick="checkPassword()">Entrar</button>
+
+</div>
+
+
+<div id="contenido" class="container hidden">
+
+<h1>Feliz cumpleaños Miguel ❤️</h1>
+
+<p>
+Hice esta pequeña página para recordarte lo importante que eres para mí.
+Cada foto, cada canción y cada palabra está llena de amor.
+</p>
+
+<audio autoplay loop>
+<source src="musica-fondo.mp3" type="audio/mpeg">
+</audio>
+
+
+<div class="section">
+
+<h2>Nuestros recuerdos 📸</h2>
+
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+
+</div>
+
+
+<div class="section">
+
+<h2>Un mensaje para ti 🎙️</h2>
+
+<audio controls>
+<source src="audio-mio.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+
+<div class="section">
+
+<h2>Nuestras canciones 🎶</h2>
+
+<p>Canción 1</p>
+<audio controls>
+<source src="cancion1.mp3" type="audio/mpeg">
+</audio>
+
+<p>Canción 2</p>
+<audio controls>
+<source src="cancion2.mp3" type="audio/mpeg">
+</audio>
+
+<p>Canción 3</p>
+<audio controls>
+<source src="cancion3.mp3" type="audio/mpeg">
+</audio>
+
+<p>Canción 4</p>
+<audio controls>
+<source src="cancion4.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+</div>
+
+</body>
+</html>
